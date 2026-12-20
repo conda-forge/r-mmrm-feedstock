@@ -3,7 +3,7 @@
 
 package:
   name: r-mmrm
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 98a3f6cae3005257e349609e16968b7fd7a6f18d1d890bcc268b79b315111523
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
